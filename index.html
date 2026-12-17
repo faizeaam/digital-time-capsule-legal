@@ -169,7 +169,7 @@
         <div class="section-heading">
           <div class="eyebrow">Simple plans</div>
           <h2>Start free. Choose a premium pack.</h2>
-          <p>Premium digital packs are planned at the prices shown below. Checkout launch is subject to Razorpay merchant approval and secure payment integration.</p>
+          <p>One-time digital packs for additional capsule cells, extended future locks, and media features.</p>
         </div>
         <div class="price-grid">
           <article class="price-card">
@@ -190,25 +190,23 @@
               <li>Photo, voice-note, and short-video support</li>
               <li>Media limits apply: photos/audio up to 5 MB; videos up to 15 seconds and 15 MB</li>
             </ul>
-            <p class="muted">Planned launch pack. Benefits activate after a verified purchase.</p>
+            <p class="muted">Pack benefits are credited to your account after payment verification.</p>
           </article>
           <article class="price-card">
             <div class="eyebrow">Vault Plus Pack</div>
             <div class="price">₹99 <small>/ one-time digital pack</small></div>
             <ul>
               <li>21 capsule cells</li>
-              <li>Planned lock limit: up to 5 years</li>
+              <li>Extended future lock limit</li>
               <li>Photo, voice-note, and short-video support</li>
               <li>Media limits apply: photos/audio up to 5 MB; videos up to 15 seconds and 15 MB</li>
             </ul>
-            <p class="muted">Planned pack. Five-year locks require backend support before launch.</p>
+            <p class="muted">Pack benefits are credited to your account after payment verification.</p>
           </article>
         </div>
         <p class="callout" style="margin-top:18px">
-          Razorpay merchant approval is in progress. Purchases will launch
-          after approval and implementation of secure checkout, server-side
-          payment verification, and account entitlement delivery. Premium
-          benefits activate only after a verified purchase.
+          Digital pack benefits are credited to the registered account after
+          the payment transaction is verified by the server.
         </p>
       </div>
     </section>
@@ -227,7 +225,7 @@
           <li><strong>Account:</strong> email address and authentication details handled by Supabase Auth. We do not store your account password in the capsule database.</li>
           <li><strong>Capsules:</strong> capsule title, secret message, unlock date, account identifier, and a salted/hashed Vault PIN verifier. The PIN itself is not stored by the capsule service.</li>
           <li><strong>Attachments:</strong> Pro users may choose a photo, record a voice note, or select a short video. Selected files are held in a private Supabase Storage bucket and linked to the capsule.</li>
-          <li><strong>Cell balance:</strong> capsule cells are managed by the server. Premium packs are planned; account credits will be updated only after a verified purchase. Rewarded ads are not used to add cells.</li>
+          <li><strong>Cell balance:</strong> capsule cells are managed by the server. Paid pack credits are updated after a transaction is verified. Rewarded ads are not used to add cells.</li>
         </ul>
         <h3>How data is protected and used</h3>
         <p>
@@ -239,12 +237,11 @@
           by the server after unlock-time and PIN checks.
         </p>
         <p>
-          The app shows no ads. Razorpay approval is being sought for the
-          premium packs. When checkout launches, Razorpay will process payment
-          credentials through its payment system, while the app will receive
-          transaction status needed for server verification and entitlement
-          delivery. The app does not store full card numbers, CVV values, UPI
-          PINs, or bank credentials.
+          The app shows no ads. When a payment is made through Razorpay, the
+          provider processes payment credentials through its payment system.
+          The app receives transaction status needed for server verification
+          and entitlement delivery. The app does not store full card numbers,
+          CVV values, UPI PINs, or bank credentials.
         </p>
         <h3>Permissions</h3>
         <ul>
@@ -291,12 +288,10 @@
         <h3>Plans and payments</h3>
         <p>
           Free accounts include two capsule slots and a one-year maximum lock.
-          Planned premium offerings are the ₹49 Pro Starter Pack (10
-          cells, up to two years) and the ₹99 Vault Plus Pack (21
-          cells, with a planned five-year lock). Razorpay merchant approval,
-          secure checkout, server-side
-          payment verification, and backend entitlement support are required
-          before purchases or premium benefits can be enabled.
+          The ₹49 Pro Starter Pack includes 10 capsule cells and a maximum
+          two-year lock. The ₹99 Vault Plus Pack includes 21 capsule cells and
+          an extended future lock limit. Paid pack benefits are credited only
+          after server-side transaction verification.
         </p>
         <h3>Service availability and acceptable use</h3>
         <p>
@@ -316,10 +311,10 @@
         <p>
           Premium packs are one-time digital purchases. Customers may request
           cancellation or a refund before purchased credits are activated.
-          Failed or duplicate
-          charges can be reported to support. Requests will be handled under
-          applicable law and the payment provider’s rules. Deleting an account
-          does not automatically refund activated, unused credits.
+          Failed or duplicate charges can be reported to support. Requests are
+          handled under applicable law and the payment provider’s rules.
+          Deleting an account does not automatically refund activated, unused
+          credits.
         </p>
         <p>
           For a cancellation request before credit activation, or to report a
